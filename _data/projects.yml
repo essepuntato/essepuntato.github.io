@@ -14,7 +14,7 @@
   img: "https://lumenproject.eu/wp-content/uploads/2025/02/Lumen.png"
 
 - name: CHANGES
-  url: "https://www.fondazionechanges.org/"
+  url: "https://www.fondazionechanges.org/pnrr/"
   description: "CHANGES involves several Italian actors – 11 universities, 4 research institutions, 3 schools for advanced studies, 6 companies, and 1 centre of excellence – to promote and preserve Italian cultural heritage in compliance with the aforementioned European policies. CHANGES covers different aspects of CH, including digital and ecological transitions, and it is organised into nine different thematic sub-projects."
   img: "https://www.uniroma3.it/wp-content/uploads/2023/01/Logo-CHANGES.png"
 
@@ -39,12 +39,12 @@
   img: "https://avatars.githubusercontent.com/u/34187113?s=200&v=4"
 
 - name: RASH Framework
-  url: "https://github.com/essepuntato/rash/"
+  url: "https://github.com/rash-framework/"
   description: "The RASH Framework is a set of specifications and writing/conversion/extraction tools for writing academic articles in RASH, i.e., a markup language defined as a subset of HTML for writing scientific articles with embedded RDF annotations."
   img: "https://raw.githubusercontent.com/essepuntato/rash/master/documentation/img/rash.png"
 
 - name: LODE
-  url: /lode/
+  url: https://lode.opencitations.net
   description: "LODE (Live OWL Documentation Environment) is a web service that automatically extracts classes, object properties, data properties, named individuals, annotation properties, general axioms and namespace declarations from an OWL ontology available on the Web, and renders them as ordered lists, together with their textual definitions, in a human-readable HTML page designed for browsing and navigation by means of embedded links."
   img: /assets/img/lode/logo.png
 

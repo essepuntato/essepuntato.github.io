@@ -1,5 +1,9 @@
-- name: "Workshop on Open Citations and Open Scholarly Metadata (WOOC 2025)"
+- name: "Workshop on Open Citations and Open Scholarly Metadata (WOOC 2027)"
   url: "https://workshop-oc.github.io"
+  role: "Organiser"
+
+- name: "Workshop on Open Citations and Open Scholarly Metadata (WOOC 2025)"
+  url: "https://workshop-oc.github.io/2025/"
   role: "Organiser"
 
 - name: "Workshop on Open Citations and Open Scholarly Metadata (WOOC 2023)"

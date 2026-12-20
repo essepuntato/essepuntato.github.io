@@ -1,4 +1,4 @@
 ---
 redirect_from: /blg
-redirect_to: https://querty.hypotheses.org
+redirect_to: https://opencitations.hypotheses.org/author/essepuntato
 ---
